@@ -1,0 +1,7 @@
+services:
+  healthcare-app:
+    build: .
+    container_name: healthcare-app
+    ports:
+      - "5000:5000"
+    restart: always
